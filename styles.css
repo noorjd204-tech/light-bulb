@@ -1,0 +1,46 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+   
+    background-color: #0a2632;
+    color: #222;
+    line-height: 1.6;
+}
+
+#lamp {
+    display: block;
+    align-items: center;
+    margin: 0 auto;
+   
+}
+
+.buttons {
+    display: flex;
+    border: none;
+    justify-content: center;
+    gap: 10px;
+   
+}
+    .buttons button {
+    padding: 6px 12px;
+    background-color: #d4d4d4;
+    color: #222;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #334766;
+}
+
+  
+
+
+
